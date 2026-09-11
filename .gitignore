@@ -1,0 +1,13 @@
+target/
+*.class
+out/
+.idea/
+*.iml
+.vscode/
+data/*.csv
+!data/.gitkeep
+out/
+*.class
+.idea/
+.vscode/
+*.iml
